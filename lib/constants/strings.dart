@@ -1,0 +1,35 @@
+class AppStrings {
+  static const appName = 'Delicious Bites';
+  static const noCategories = 'No categories found';
+  static const noMealsForThisCategory = 'No meals found for this category';
+  static const retry = 'Retry';
+  static const searchMeals = 'Search Meals';
+  static const noFavorites = 'No favorites yet';
+  static const noMealsFound = 'Meal details not found';
+  static const mealDetails = 'Meal Details';
+  static const tapOnHeart = 'Tap the heart icon on any meal to add it here';
+  static const noSearchResults = 'No results found for your search';
+  static const searchPlaceholder = 'Search for meals...';
+  static const favorite = 'Favorite';
+  static const category = 'Category';
+  static const meal = 'Meal';
+  static const ingredients = 'Ingredients';
+  static const instructions = 'Instructions';
+  static const home = 'Home';
+  static const favorites = 'Favorites';
+  static const search = 'Search';
+  static const profile = 'Profile';
+  static const watchTutorial = 'Watch Tutorial';
+  static const personalInfo = 'Personal Information';
+  static const changePassword = 'Change Password';
+  static const notifications = 'Notifications';
+  static const paymentMethods = 'Payment Methods';
+  static const helpCenter = 'Help Center';
+  static const logout = 'Logout';
+  static const searchMealsHint = 'Search for meals by name or ingredient';
+  static const error = 'Error';
+  static const openingYoutube = 'Opening YouTube';
+  static const alexName = 'Alex Johnson';
+  static const alexEmail = 'alex.johnson@example.com';
+  static const noResultsFoundFor = 'No results found for';
+}
